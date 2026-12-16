@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pong | Enhanced</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header>
+      <div class="eyebrow">VIBE CODING · HANDS-ON EXERCISE</div>
+      <h1>PONG <span>/ ENHANCED</span></h1>
+      <p>One player. One computer. First to 7 wins.</p>
+    </header>
+    <section class="scoreboard" aria-label="Score">
+      <div><small>YOU</small><strong id="playerScore">0</strong></div>
+      <div class="versus">VS</div>
+      <div><small>COMPUTER</small><strong id="cpuScore">0</strong></div>
+    </section>
+    <div class="status-line">MATCH STATUS: <strong id="matchStatus" role="status" aria-live="polite">READY</strong></div>
+    <div class="court-wrap">
+      <canvas id="court" width="960" height="500" aria-label="Pong game court"></canvas>
+      <div id="overlay" class="overlay">
+        <div class="overlay-panel">
+          <h2 id="overlayTitle">READY TO PLAY?</h2>
+          <p id="overlayText">Move your paddle and keep the ball in play.</p>
+          <button id="startButton" type="button">START GAME</button>
+        </div>
+      </div>
+    </div>
+    <div class="bottom-bar">
+      <div class="instructions"><strong>CONTROLS</strong><span>Move mouse over court or use <kbd>↑</kbd> <kbd>↓</kbd> arrows</span></div>
+      <div class="actions">
+        <button id="muteButton" type="button" aria-pressed="false">♪ Sound On</button>
+        <button id="pauseButton" type="button" disabled>Ⅱ Pause</button>
+        <button id="restartButton" type="button">↻ Restart</button>
+      </div>
+    </div>
+    <p class="hint">Space: Start / Pause / Resume · P: Pause / Resume · R: Restart · Refresh resets the match.</p>
+  </main>
+</body>
+</html>
